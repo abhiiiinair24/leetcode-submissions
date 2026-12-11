@@ -2,7 +2,7 @@ class Solution:
     def intersect(self, nums1: list[int], nums2: list[int]) -> list[int]:
         
         count = {}
-        dict2 = {}
+       # dict2 = {}
         for num in nums1:
             if num in count:
                 count[num] +=1
